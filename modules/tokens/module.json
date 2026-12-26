@@ -1,0 +1,47 @@
+{
+  "id": "generate-token",
+  "version": "1.0.0",
+  "enabled": true,
+  "name": "Generuj token",
+  "runtime": "powershell",
+  "entry": "New-Token.ps1",
+  "contexts": [
+    "folder-background",
+    "desktop"
+  ],
+  "commands": [
+    {
+      "id": "hex-16",
+      "name": "16 znakow HEX",
+      "arguments": [
+        "-Length",
+        "16"
+      ]
+    },
+    {
+      "id": "hex-32",
+      "name": "32 znakow HEX",
+      "arguments": [
+        "-Length",
+        "32"
+      ]
+    },
+    {
+      "id": "hex-64",
+      "name": "64 znakow HEX",
+      "arguments": [
+        "-Length",
+        "64"
+      ]
+    },
+    {
+      "id": "hex-128",
+      "name": "128 znakow HEX",
+      "arguments": [
+        "-Length",
+        "128"
+      ]
+    }
+  ],
+  "order": 20
+}
