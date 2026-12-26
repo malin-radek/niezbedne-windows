@@ -1,0 +1,17 @@
+{
+  "id": "save-clipboard",
+  "version": "1.0.0",
+  "enabled": true,
+  "name": "Zapisz schowek do pliku",
+  "runtime": "powershell",
+  "entry": "Save-Clipboard.ps1",
+  "contexts": [
+    "folder-background",
+    "desktop"
+  ],
+  "arguments": [
+    "-Folder",
+    "{folder}"
+  ],
+  "order": 10
+}
